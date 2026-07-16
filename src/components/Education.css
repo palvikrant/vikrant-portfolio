@@ -1,0 +1,45 @@
+.education__timeline {
+  position: relative;
+  padding-left: 28px;
+  border-left: 1px solid var(--line);
+}
+
+.education__item {
+  position: relative;
+  padding-bottom: 44px;
+}
+
+.education__item:last-child {
+  padding-bottom: 0;
+}
+
+.education__dot {
+  position: absolute;
+  left: -33px;
+  top: 4px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px var(--bg);
+}
+
+.education__year {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.education__details h3 {
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.education__details p {
+  color: var(--text-dim);
+  font-size: 15px;
+}

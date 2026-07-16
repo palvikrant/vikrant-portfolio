@@ -1,0 +1,50 @@
+.contact__inner {
+  max-width: 640px;
+}
+
+.contact__text {
+  color: var(--text-dim);
+  font-size: 17px;
+  margin-bottom: 40px;
+}
+
+.contact__details {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 36px;
+}
+
+.contact__item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 18px 22px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  transition: border-color 0.2s ease;
+}
+
+.contact__item:hover {
+  border-color: var(--accent);
+}
+
+.contact__label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-dim);
+}
+
+.contact__value {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.contact__social {
+  display: flex;
+  gap: 14px;
+}

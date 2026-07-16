@@ -1,0 +1,61 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 140px;
+}
+
+.hero__inner {
+  max-width: 780px;
+}
+
+.hero__name {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(48px, 9vw, 96px);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  margin-bottom: 24px;
+}
+
+.hero__role {
+  font-family: var(--font-mono);
+  font-size: clamp(16px, 2.4vw, 20px);
+  color: var(--accent);
+  margin-bottom: 28px;
+  min-height: 28px;
+}
+
+.hero__role-prefix {
+  color: var(--text-dim);
+}
+
+.hero__cursor {
+  display: inline-block;
+  margin-left: 2px;
+  animation: blink 1s step-start infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.hero__bio {
+  font-size: clamp(16px, 2vw, 19px);
+  color: var(--text-dim);
+  max-width: 620px;
+  margin-bottom: 44px;
+}
+
+.hero__highlight {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.hero__actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
